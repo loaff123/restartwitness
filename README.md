@@ -1,5 +1,11 @@
 # RestartWitness
 
+[Interactive comparison on GitHub Pages](https://loaff123.github.io/restartwitness/) · [ChatGPT Site](https://restartwitness.lyczz.chatgpt.site/)
+
+[在线演示](https://loaff123.github.io/restartwitness/) · [备用站点](https://restartwitness.lyczz.chatgpt.site/)
+
+切换正常和故障案例，逐步对比模拟在恢复前后的轨迹。
+
 **Where does a scientific restart stop agreeing?**
 
 Run the same local experiment without saving, saving and continuing, and saving then restoring in a fresh Python interpreter. Inspect all three direct comparisons, distinguish inconclusive controls from attributable differences, and reduce a failing checkpoint schedule without shortening the experiment.
@@ -108,7 +114,7 @@ python experiments/evaluate.py --group conventional --out results/conventional
 
 Each group has an explicit 600-second budget and reports every planned case, including unrun ones. Fixed/random/boundary each allocate 1,280 simulated steps per fixture including all controls. Process starts and wall time are recorded separately. The conventional midpoint/final-only row has a smaller workload and is excluded from equal-budget claims. No confidence intervals or population defect-rate estimates are attached to this hand-selected deterministic corpus. See [fixtures](docs/fixtures.md), [measured results](docs/experiment-results.md), and [reproduction](docs/reproduction.md).
 
-The [interactive preview](https://restartwitness.lyczz.chatgpt.site) includes verified reports and a complete source/evidence download. The [public GitHub repository](https://github.com/loaff123/restartwitness) contains the source. See the [exact-commit CI results](https://github.com/loaff123/restartwitness/actions) for platform verification. The complete download records its verified commit and CI run in release-manifest.json.
+The [interactive preview](https://loaff123.github.io/restartwitness/) includes verified reports and a [complete source and evidence download](https://loaff123.github.io/restartwitness/RestartWitness-Complete.zip). The [public GitHub repository](https://github.com/loaff123/restartwitness) contains the source. See the [exact-commit CI results](https://github.com/loaff123/restartwitness/actions) for platform verification. The complete download records its verified commit and CI run in release-manifest.json.
 
 ## Scope and related work
 
