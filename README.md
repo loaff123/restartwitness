@@ -114,6 +114,6 @@ The [interactive preview](https://restartwitness.lyczz.chatgpt.site) includes ve
 
 Restart testing is established practice. AMReX and PyRETIS already support restart comparisons; PyRETIS includes whole-history and record-count diagnostics. DMTCP/SCR provide checkpoint mechanisms and ReFrame provides regression orchestration. RestartWitness is a focused integration of controls, event-cut schedules, reduction and replayable evidence, not a claim to have invented checkpointing or trajectory comparison. See [research context](docs/research-context.md).
 
-No GPU/MPI, crash-at-mid-write, power-loss, cross-hardware certification, stochastic distribution testing, automatic repair, hosted code execution or unsolicited upstream reporting. REBOUND disallows AI-generated issues/PRs; none are submitted here.
+No GPU/MPI, crash-at-mid-write, power-loss, cross-hardware certification, stochastic distribution testing, automatic repair, hosted code execution or unsolicited upstream reporting. See the [contribution guidelines](CONTRIBUTING.md) for REBOUND’s submission policy.
 
 BSD-3-Clause for original code. Optional scientific libraries retain their own licenses and are not bundled.

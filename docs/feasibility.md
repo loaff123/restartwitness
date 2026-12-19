@@ -29,4 +29,4 @@ A bounded [historical OpenMM release comparison](../experiments/historical/openm
 - [OpenMM Simulation State/checkpoint distinction](https://docs.openmm.org/latest/api-python/generated/openmm.app.simulation.Simulation.html)
 - [OpenMM licensing](https://docs.openmm.org/latest/userguide/library/01_introduction.html)
 
-REBOUND is separately installed GPL-3.0-or-later software. No library binaries or source are bundled in RestartWitness. OpenMM licensing varies by component; this profile only selects Reference. No upstream issue or pull request will be sent, including REBOUND's disallowed AI-generated submissions.
+REBOUND is separately installed GPL-3.0-or-later software. No library binaries or source are bundled in RestartWitness. OpenMM licensing varies by component; this profile only selects Reference. No upstream issue or pull request will be sent. [Contribution guidelines](../CONTRIBUTING.md) cover REBOUND’s submission policy.
